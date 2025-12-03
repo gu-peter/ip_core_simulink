@@ -1,0 +1,12 @@
+#-----------------------------------------------------------
+# Vivado v2021.1_AR76780 (64-bit)
+# SW Build 3247384 on Thu Jun 10 19:36:07 MDT 2021
+# IP Build 3246043 on Fri Jun 11 00:30:35 MDT 2021
+# Start of session at: Thu Nov 13 17:34:56 2025
+# Process ID: 571836
+# Current directory: /home/peter/git/jcns-26/ofdm_demod_chEst/hdl_prj/ipcore/Demodulat_ip_v1_0/prj_ip
+# Command line: vivado -mode batch -notrace -source vivado_ip_package.tcl
+# Log file: /home/peter/git/jcns-26/ofdm_demod_chEst/hdl_prj/ipcore/Demodulat_ip_v1_0/prj_ip/vivado.log
+# Journal file: /home/peter/git/jcns-26/ofdm_demod_chEst/hdl_prj/ipcore/Demodulat_ip_v1_0/prj_ip/vivado.jou
+#-----------------------------------------------------------
+source vivado_ip_package.tcl -notrace
